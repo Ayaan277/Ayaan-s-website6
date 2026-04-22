@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot BeansWeb</title>
+    <link rel="stylesheet" href="styles.css">
+	<style> 
+	.open-button {
+  background-color: #555;
+  color: white;
+  padding: 16px 20px;
+  border: none;
+  cursor: pointer;
+  opacity: 0.8;
+  width: 280px;
+}
+
+/* The popup form - hidden by default */
+.form-popup {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  right: 15px;
+  border: 3px solid #f1f1f1;
+}
+
+/* Add styles to the form container */
+.form-container {
+  max-width: 300px;
+  padding: 10px;
+  background-color: white;
+}
+
+/* Full-width input fields */
+.form-container input[type=text], .form-container input[type=password] {
+  width: 100%;
+  padding: 15px;
+  margin: 5px 0 22px 0;
+  border: none;
+  background: #f1f1f1;
+}
+
+/* When the inputs get focus, do something */
+.form-container input[type=text]:focus, .form-container input[type=password]:focus {
+  background-color: #ddd;
+  outline: none;
+}
+
+/* Set a style for the submit/login button */
+.form-container .btn {
+  background-color: #04AA6D;
+  color: white;
+  padding: 16px 20px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  margin-bottom:10px;
+  opacity: 0.8;
+}
+
+/* Add a red background color to the cancel button */
+.form-container .cancel {
+  background-color: red;
+}
+
+/* Add some hover effects to buttons */
+.form-container .btn:hover, .open-button:hover {
+  opacity: 1;
+}
+	
+	
+	</style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                 <li><a href="index.html">Home</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="regsiter.html">Registration</a></li>
+                <li><a href="contact us.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="title-section">
+        <div class="scrolling-title"><img src="title.png" width="666" height="220" alt=""/></div>
+    </div>
+    <main>
+        <div class="content">
+            <h1>Courses</h1>
+          <p>This course offers in‑depth training in designing and  building modern, responsive websites. Learners gain practical experience with  core web technologies, including HTML, CSS, and JavaScript, while developing  the skills needed to create intuitive and accessible user interfaces. The  curriculum also covers multimedia integration and backend development using  frameworks such as Django or Node.js. Strong emphasis is placed on contemporary  industry practices, including Git version control, accessibility compliance,  and cross‑browser testing to ensure high‑quality,  reliable websites across all platforms.</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/GxmfcnU3feo?si=_zkOPFX62pR4Qx47" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>&nbsp;</p>
+          <p>This course offers in‑depth training in designing and  building modern, responsive websites. Learners gain practical experience with  core web technologies, including HTML, CSS, and JavaScript, while developing  the skills needed to create intuitive and accessible user interfaces. The  curriculum also covers multimedia integration and backend development using  frameworks such as Django or Node.js. Strong emphasis is placed on contemporary  industry practices, including Git version control, accessibility compliance,  and cross‑browser testing to ensure high‑quality,  reliable websites across all platforms.</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/_DVVNOGYtmU?si=oG5Ctjs0JB2TQB_l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>&nbsp;</p>
+          <p>This course offers in‑depth training in designing and  building modern, responsive websites. Learners gain practical experience with  core web technologies, including HTML, CSS, and JavaScript, while developing  the skills needed to create intuitive and accessible user interfaces. The  curriculum also covers multimedia integration and backend development using  frameworks such as Django or Node.js. Strong emphasis is placed on contemporary  industry practices, including Git version control, accessibility compliance,  and cross‑browser testing to ensure high‑quality,  reliable websites across all platforms.</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/K5KVEU3aaeQ?si=T9MygPVc6ESFL7kU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>&nbsp;</p>
+          <p><button class="open-button" onclick="openForm()">Open Form</button>
+
+<div class="form-popup" id="myForm">
+  <form action="/action_page.php" class="form-container">
+    <h1>Login</h1>
+
+    <label for="email"><b>Email</b></label>
+    <input type="text" placeholder="Enter Email" name="email" required>
+
+    <label for="psw"><b>Password</b></label>
+    <input type="password" placeholder="Enter Password" name="psw" required>
+
+    <button type="submit" class="btn">Login</button>
+    <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+  </form>
+</div>
+
+<script>
+function openForm() {
+  document.getElementById("myForm").style.display = "block";
+}
+
+function closeForm() {
+  document.getElementById("myForm").style.display = "none";
+}
+</script></p>
+        </div>
+    </main>
+    <footer>
+        <ul>
+            <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+            <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+            <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
